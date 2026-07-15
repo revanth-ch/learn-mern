@@ -1,0 +1,40 @@
+<html>
+    <head>
+         <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>   
+    </head>
+
+<body>
+    <div style="display: flex; justify-content: space-between;">
+        <div id="notes-display">
+            Loading...
+        </div>
+
+        <div>
+            <input type="text", id="noteinput", style="margin-bottom: 20px; padding-bottom: 300px; padding-left: 100px;"/>
+            <br>
+            <button onclick="addTodo()">Create a note</button>
+        </div>
+    </div>
+    <script>
+        async function addTodo() {
+                await axios.post("http://localhost:3000/notes", {
+                note: document.getElementById("noteinput").value
+            });
+            document.getElementById("noteinput").value = "";
+        }
+        async function getTodos(){
+            const response = await axios.get("http://localhost:3000/notes");
+            document.getElementById("notes-display").innerHTML = "";
+            const notes = response.data.notes;
+            for(let i = 0; i<notes.length; i++){
+                const notenode = document.createElement("div");
+                notenode.innerHTML = notes[i];
+                notenode.setAttribute("style", "border: 2px solid black; padding: 10px;")
+                document.getElementById("notes-display").appendChild(notenode);
+            }
+        }
+        getTodos();
+    </script>
+</body>
+
+</html>
