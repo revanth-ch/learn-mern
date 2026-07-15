@@ -1,0 +1,23 @@
+{
+  "name": "spidermonkey",
+  "version": "1.0.0",
+  "description": "experimental repo solely meant for learning and contextual understanding",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/revanth-ch/spidermonkey.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/revanth-ch/spidermonkey/issues"
+  },
+  "homepage": "https://github.com/revanth-ch/spidermonkey#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
