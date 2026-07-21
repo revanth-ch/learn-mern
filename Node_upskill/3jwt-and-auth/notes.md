@@ -20,4 +20,6 @@ Authentication ==>
     ->GET endpoint to retreive the notes
     ->writing appropriate frontend for the backend
     ->creating a third GET endpoint to server html
-    ->
+    ->Making a change to detect wakatime heartbeat
+    ->Heart beat was successfully detected.
+    
